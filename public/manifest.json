@@ -1,0 +1,23 @@
+{
+    "name": "PWA Conversion Workbench",
+    "short_name": "AI PWA Studio",
+    "description": "Create brand-neutral installable PWAs and deploy to GitHub",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#6C63FF",
+    "icons": [
+        {
+            "src": "/assets/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "categories": ["development", "productivity", "utilities"],
+    "lang": "en"
+}

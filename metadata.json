@@ -1,0 +1,6 @@
+{
+  "name": "PWA Conversion Workbench",
+  "description": "A web-based AI studio that automates creation of brand-neutral installable PWAs, with direct integration to GitHub for repo management and deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
